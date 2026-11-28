@@ -27,9 +27,6 @@ IN4533-BT02-0024418363/
 
 - Cách cài: **cài trực tiếp PostgreSQL 18 trên Windows**, quản lý bằng công cụ đồ hoạ **pgAdmin 4**.
 - Database sử dụng: `postgres`, user `postgres`, máy chủ `localhost`, cổng `5432`.
-- Ảnh chụp màn hình kết nối thành công bằng pgAdmin:
-
-![Kết nối PostgreSQL thành công](docs/images/01-ket-noi-postgres.png)
 
 ### Cách chạy các tệp SQL
 
@@ -83,28 +80,3 @@ Truy vấn dùng tham số (`@courseId`, `@memberId`, ...), không nối chuỗi
    API lắng nghe tại `http://localhost:5000`.
 4. Gọi thử bằng trình duyệt (GET) hoặc `curl` trong `cmd` như trong `docs/requests.md`.
 
-### Ảnh kết quả gọi thử
-
-**GET danh sách đăng ký của khoá học 2 (trước khi thêm), trả về 3 phiếu:**
-
-![GET](docs/images/02-api-get.png)
-
-**POST tạo đăng ký, `201 Created`:**
-
-![POST 201](docs/images/03-api-post-201.png)
-
-**POST lần hai, trùng đăng ký, `409 Conflict` (Problem Details):**
-
-![POST 409](docs/images/04-api-post-409.png)
-
-**PATCH xác nhận phiếu 2, `200 OK`:**
-
-![PATCH 200](docs/images/05-api-patch-200.png)
-
-**GET lại sau khi thêm và xác nhận: có thêm phiếu id 7, phiếu id 2 đã `confirmed`:**
-
-![GET sau khi thêm](docs/images/06-api-get-sau-khi-them.png)
-
-**PATCH huỷ phiếu 6, `200 OK`:**
-
-![PATCH huỷ 200](docs/images/07-api-cancel-200.png)
