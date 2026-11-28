@@ -17,9 +17,6 @@ docker exec -it eduhub-pg psql -U postgres -d eduhub
 psql -h localhost -U postgres -d eduhub
 ```
 
-Ảnh chụp màn hình kết nối thành công: `docs/psql-connected.png`
-
-![Kết nối thành công](docs/psql-connected.png)
 
 ## Chạy các tệp SQL
 
